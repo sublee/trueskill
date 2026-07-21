@@ -35,7 +35,7 @@ def various_backends(backends=None):
             try:
                 sig = inspect.signature(f)
             except AttributeError:
-                spec = inspect.getargspec(f)
+                spec = inspect.getfullargspec(f)
                 params = spec[0]
             else:
                 params = sig.parameters
