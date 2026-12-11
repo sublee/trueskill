@@ -74,7 +74,7 @@ def cdf(x, mu=0, sigma=1):
 
 def pdf(x, mu=0, sigma=1):
     """Probability density function"""
-    return (1 / math.sqrt(2 * math.pi) * abs(sigma) *
+    return (1 / (math.sqrt(2 * math.pi) * abs(sigma)) *
             math.exp(-(((x - mu) / abs(sigma)) ** 2 / 2)))
 
 
